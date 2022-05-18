@@ -1,2 +1,3 @@
-Valentina Gledys Acosta Hernandez & Hans Camilo Correa Castro#
- [Introducción](https://github.com/valentinaache/Workshop-8/wiki/Home)
+# Integrantes 
+## Valentina Gledys Acosta Hernandez
+## Hans Camilo Correa Castro
